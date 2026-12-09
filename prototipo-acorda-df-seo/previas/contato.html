@@ -166,7 +166,7 @@ function gradeComAnuncio(lista){
     (cau.length ? ad970mid() + '<div class="cat-grid">' + cau.map(card).join('') + '</div>' : '');
 }
 function ad(cls, rotulo){
-  return '<a class="ad ' + cls + '" data-evento="anuncio-clique" href="#/pagina/anuncie" aria-label="Publicidade. Anuncie neste espaço"><span class="tg">Publicidade</span></a>';
+  return '<a class="ad ' + cls + '" data-evento="anuncio-clique" href="#/pagina/anuncie" aria-label="Publicidade ' + rotulo + '"><span class="tg">Publicidade</span><span>' + rotulo + '</span></a>';
 }
 function card(a){
   return '<article class="card"><a class="thumb" href="#/materia/' + a.id + '">' + imgTag(a) + '</a>' +
