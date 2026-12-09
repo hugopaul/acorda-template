@@ -1,0 +1,13 @@
+/*
+Theme Name: Acorda DF
+Theme URI: https://acordadf.com.br/
+Author: Acorda DF
+Description: Tema editorial para notícias, editorias e páginas. Mantém a identidade do Acorda DF — coral, navy, verde e Archivo — com layout modernizado para WordPress.
+Version: 1.0.0
+Requires at least: 6.2
+Tested up to: 6.7
+Requires PHP: 7.4
+Text Domain: acorda-df
+*/
+
+/* Os estilos ficam em assets/css/main.css e são carregados por functions.php. */

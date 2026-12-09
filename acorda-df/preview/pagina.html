@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contato | Acorda DF</title>
+<link rel="stylesheet" href="../assets/css/main.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;560;700;800&family=Archivo+Black&display=swap" rel="stylesheet">
+</head>
+<body class="interna">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="mast"><div class="accent"></div>
+<header class="top"><div class="wrap top-in">
+  <a class="logo" href="index.html"><img src="../assets/img/logo-mark.jpg" alt="Acorda DF" width="142" height="72"></a>
+  <form class="search" action="busca.html"><label class="sr" for="busca-input">Buscar</label><button class="search-toggle" type="button" aria-expanded="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button><input id="busca-input" type="search" placeholder="Buscar notícias"><button type="submit">Buscar</button></form>
+  <button class="burger" id="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</div></header>
+<nav class="nav"><div class="wrap"><ul><li><a href="index.html">Início</a></li><li><a href="categoria.html">Distrito Federal</a></li></ul></div></nav>
+</div>
+<div class="menu-bg" id="menu-bg"></div>
+<nav class="menu" id="menu" aria-hidden="true"><button class="menu-x" type="button">×</button><ul class="m-lista"><li><a class="m-link" href="index.html">Início</a></li><li><a class="m-link" href="pagina.html">Contato</a></li></ul></nav>
+<div class="voltar-bar"><div class="wrap"><a class="voltar-btn" href="index.html" data-voltar><span>‹</span> Voltar</a></div></div>
+<main id="conteudo" class="wrap">
+  <article class="estatica">
+    <nav class="crumb"><a href="index.html">Início</a><span>›</span><span>Contato</span></nav>
+    <h1>Contato</h1>
+    <div class="a-body">
+      <p>Fale com a redação do Acorda DF. Use o formulário para pautas, correções e parcerias.</p>
+      <form class="form" action="#" method="post">
+        <label>Nome<input type="text" name="nome" required></label>
+        <label>E-mail<input type="email" name="email" required></label>
+        <label>Assunto<select name="assunto"><option>Pauta</option><option>Correção</option><option>Anúncio</option></select></label>
+        <label>Mensagem<textarea name="mensagem" rows="5" required></textarea></label>
+        <button type="submit">Enviar</button>
+      </form>
+    </div>
+  </article>
+</main>
+<footer class="foot"><div class="wrap"><p class="foot-legal">© 2026 Acorda DF</p></div></footer>
+<div class="cookie" id="cookie" hidden><p>Cookies</p><button id="cookie-aceitar" type="button">Aceitar</button><button id="cookie-recusar" type="button">Recusar</button></div>
+<script src="../assets/js/theme.js"></script>
+</body></html>

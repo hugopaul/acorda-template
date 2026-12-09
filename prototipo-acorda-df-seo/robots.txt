@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /?s=
+Disallow: /busca
+
+Sitemap: https://acordadf.com.br/sitemap.xml
+Sitemap: https://acordadf.com.br/news-sitemap.xml

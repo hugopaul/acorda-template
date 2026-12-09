@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1120px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "coral", "color": "#E2503F", "name": "Coral" },
+        { "slug": "navy", "color": "#061236", "name": "Navy" },
+        { "slug": "verde", "color": "#3E4B26", "name": "Verde" },
+        { "slug": "teal", "color": "#398878", "name": "Teal" },
+        { "slug": "ink", "color": "#15150F", "name": "Tinta" },
+        { "slug": "paper", "color": "#F7F6F1", "name": "Papel" },
+        { "slug": "branco", "color": "#FFFFFF", "name": "Branco" },
+        { "slug": "mute", "color": "#6B6A60", "name": "Cinza" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "archivo",
+          "name": "Archivo",
+          "fontFamily": "Archivo, system-ui, sans-serif"
+        },
+        {
+          "slug": "archivo-black",
+          "name": "Archivo Black",
+          "fontFamily": "\"Archivo Black\", Archivo, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#F7F6F1",
+      "text": "#15150F"
+    },
+    "elements": {
+      "link": {
+        "color": { "text": "#061236" }
+      },
+      "heading": {
+        "typography": { "fontFamily": "\"Archivo Black\", Archivo, sans-serif", "fontWeight": "400" }
+      }
+    }
+  }
+}
